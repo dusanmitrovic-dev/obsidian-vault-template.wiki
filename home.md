@@ -5,7 +5,7 @@ Welcome to the official documentation. This wiki serves as the guide for setting
 ### Table of Contents
 
 #### 1. Getting Started
-- [Installation-Examples](installation-examples)
+- [Installation Examples](installation-examples)
 - [Folder Structure Deep Dive](folder-structure)
 
 #### 2. Methodology
