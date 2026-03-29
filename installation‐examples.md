@@ -5,6 +5,8 @@ While the Quick Start command in the `README.md` installs the default vault, the
 > [!NOTE]
 > The `install.sh` is compatible with `Linux`. `MacOS` and `Windows` support is planned.
 
+---
+
 ## Bash Installer Options
 
 | Argument | Short | Description | Default | Examples |
@@ -14,7 +16,9 @@ While the Quick Start command in the `README.md` installs the default vault, the
 | `--info` | `-i` | Output the resolved tag name without downloading or installing | | |
 | `--help` | `-h` |Display the script usage info. | | |
 
-### Usage Examples:
+---
+
+### Usage Examples
 
 > [!IMPORTANT]
 > When piping the script from `curl` into `bash`, you must pass arguments using `-s --` followed by the flags you want to use.
