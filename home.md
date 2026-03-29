@@ -1,6 +1,6 @@
 ## Welcome to the Obsidian Vault Starter Template wiki!
 
-Welcome to the official documentation. This wiki serves as the guide for setting up, customizing, and scaling your Obsidian vault.
+This wiki serves as the guide for setting up, customizing, and scaling your Obsidian vault.
 
 ### Table of Contents
 
