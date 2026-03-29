@@ -6,6 +6,7 @@ Welcome to the official documentation. This wiki serves as the guide for setting
 
 #### 1. Getting Started
 - [Installation Examples](https://github.com/dusanmitrovic-dev/obsidian-vault-template/wiki/installation%E2%80%90examples)
+  - [Usage Linux](usage-examples-linux)
 - [Folder Structure Deep Dive](folder-structure)
 
 #### 2. Methodology
