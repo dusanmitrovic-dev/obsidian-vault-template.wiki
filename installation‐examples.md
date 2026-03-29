@@ -18,4 +18,4 @@ While the Quick Start command in the `README.md` installs the default vault, the
 
 ---
 
-Next: [Usage Examples Linux]()
+Read Next: [Usage Examples Linux](https://github.com/dusanmitrovic-dev/obsidian-vault-template/wiki/usage%E2%80%90examples%E2%80%90linux)
