@@ -1,4 +1,4 @@
-# Installation Examples
+# Installation
 
 While the Quick Start command in the `README.md` installs the default vault, the installation script accepts several arguments to customize your setup.
 
