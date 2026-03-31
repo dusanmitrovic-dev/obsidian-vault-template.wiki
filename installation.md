@@ -3,7 +3,7 @@
 While the Quick Start command in the `README.md` installs the default vault, the installation script accepts several arguments to customize your setup.
 
 > [!NOTE]
-> The `install.sh` is compatible with `Linux`. `MacOS` and `Windows` support is planned.
+> The `install.sh` is compatible with `Linux` and may work on `macOS` (not tested). `Windows` support is planned.
 
 ---
 
