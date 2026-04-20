@@ -3,6 +3,11 @@
 > [!IMPORTANT]
 > When piping the script from `curl` into `bash`, you must pass arguments using `-s --` followed by the flags you want to use.
 
+> Fallback URL: 
+```
+https://raw.githubusercontent.com/dusanmitrovic-dev/obsidian-vault-template/latest/scripts/install.sh
+```
+
 ---
 
 > **Install with a custom vault name:**
@@ -11,7 +16,7 @@
 > If you want the vault to be named `second-brain` instead of the default `vault`.
 
 ```bash
-curl -sSL https://raw.githubusercontent.com/dusanmitrovic-dev/obsidian-vault-template/latest/scripts/install.sh | bash -s -- --name="second-brain"
+curl -sSL vault.mainframeforge.com | bash -s -- --name="second-brain"
 ```
 
 ---
@@ -22,7 +27,7 @@ curl -sSL https://raw.githubusercontent.com/dusanmitrovic-dev/obsidian-vault-tem
 > If you want to target a specific tag or branch (e.g, `v1.0.0` or `main`).
 
 ```bash
-curl -sSL https://raw.githubusercontent.com/dusanmitrovic-dev/obsidian-vault-template/latest/scripts/install.sh | bash -s -- --tag="v1.0.0"
+curl -sSL vault.mainframeforge.com | bash -s -- --tag="v1.0.0"
 ```
 
 ---
@@ -34,7 +39,7 @@ curl -sSL https://raw.githubusercontent.com/dusanmitrovic-dev/obsidian-vault-tem
 > If this argument is combined with other arguments, they will be ignored.
 
 ```bash
-curl -sSL https://raw.githubusercontent.com/dusanmitrovic-dev/obsidian-vault-template/latest/scripts/install.sh | bash -s -- --info
+curl -sSL vault.mainframeforge.com | bash -s -- --info
 ```
 
 ---
@@ -45,7 +50,7 @@ curl -sSL https://raw.githubusercontent.com/dusanmitrovic-dev/obsidian-vault-tem
 > Help command, which will print usage.
 
 ```bash
-curl -sSL https://raw.githubusercontent.com/dusanmitrovic-dev/obsidian-vault-template/latest/scripts/install.sh | bash -s -- --help
+curl -sSL vault.mainframeforge.com | bash -s -- --help
 ```
 
 ---
@@ -56,7 +61,7 @@ curl -sSL https://raw.githubusercontent.com/dusanmitrovic-dev/obsidian-vault-tem
 > Combine arguments for custom workflow.
 
 ```bash
-curl -sSL https://raw.githubusercontent.com/dusanmitrovic-dev/obsidian-vault-template/latest/scripts/install.sh | bash -s -- --tag="v1.0.0" --name="second-brain"
+curl -sSL vault.mainframeforge.com | bash -s -- --tag="v1.0.0" --name="second-brain"
 ```
 
 > [!IMPORTANT]
