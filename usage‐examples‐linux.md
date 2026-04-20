@@ -16,7 +16,7 @@ https://raw.githubusercontent.com/dusanmitrovic-dev/obsidian-vault-template/late
 > If you want the vault to be named `second-brain` instead of the default `vault`.
 
 ```bash
-curl -sSL vault.mainframeforge.com | bash -s -- --name="second-brain"
+curl -sSL https://vault.mainframeforge.com | bash -s -- --name="second-brain"
 ```
 
 ---
@@ -27,7 +27,7 @@ curl -sSL vault.mainframeforge.com | bash -s -- --name="second-brain"
 > If you want to target a specific tag or branch (e.g, `v1.0.0` or `main`).
 
 ```bash
-curl -sSL vault.mainframeforge.com | bash -s -- --tag="v1.0.0"
+curl -sSL https://vault.mainframeforge.com | bash -s -- --tag="v1.0.0"
 ```
 
 ---
@@ -39,7 +39,7 @@ curl -sSL vault.mainframeforge.com | bash -s -- --tag="v1.0.0"
 > If this argument is combined with other arguments, they will be ignored.
 
 ```bash
-curl -sSL vault.mainframeforge.com | bash -s -- --info
+curl -sSL https://vault.mainframeforge.com | bash -s -- --info
 ```
 
 ---
@@ -50,7 +50,7 @@ curl -sSL vault.mainframeforge.com | bash -s -- --info
 > Help command, which will print usage.
 
 ```bash
-curl -sSL vault.mainframeforge.com | bash -s -- --help
+curl -sSL https://vault.mainframeforge.com | bash -s -- --help
 ```
 
 ---
@@ -61,7 +61,7 @@ curl -sSL vault.mainframeforge.com | bash -s -- --help
 > Combine arguments for custom workflow.
 
 ```bash
-curl -sSL vault.mainframeforge.com | bash -s -- --tag="v1.0.0" --name="second-brain"
+curl -sSL https://vault.mainframeforge.com | bash -s -- --tag="v1.0.0" --name="second-brain"
 ```
 
 > [!IMPORTANT]
